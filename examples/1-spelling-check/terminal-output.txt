@@ -1,0 +1,12 @@
+Shown when the prompt is sent (UserPromptSubmit hook):
+Tool Advisor | project: shop-dashboard
+Stack: Node.js
+Prompt: "Review the README.md in this project for spelling mistake..."
+  - [skill] Code review skill: Runs a structured review of the current diff for correctness bugs.
+Full report: .advisor/reports/20261217-121456-pre.md
+
+Shown when Claude finishes (Stop hook):
+Tool Advisor | tools used for this prompt
+  No plugins, connectors or skills were used.
+Recommended but not used: Code review skill
+Full report: .advisor/reports/20261217-121459-post.md

@@ -1,0 +1,14 @@
+Shown when the prompt is sent (UserPromptSubmit hook):
+Tool Advisor | project: shop-dashboard
+Stack: Node.js
+Prompt: "/tool-advisor:advise add sales charts to the dashboard an..."
+  - [skill] Data visualization skill: Produces clear, consistent charts and dashboards.
+  - [connector] GitHub connector: Lets Claude read issues, pull requests and repository files directly.
+  - [skill] Code review skill: Runs a structured review of the current diff for correctness bugs.
+Full report: .advisor/reports/20261217-121508-pre.md
+
+Shown when Claude finishes (Stop hook):
+Tool Advisor | tools used for this prompt
+  - plugin skill: advise (1 call(s))
+Recommended but not used: Data visualization skill, GitHub connector, Code review skill
+Full report: .advisor/reports/20261217-121511-post.md
