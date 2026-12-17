@@ -1,0 +1,13 @@
+{
+  "name": "tool-advisor-marketplace",
+  "owner": {
+    "name": "YOUR NAME"
+  },
+  "plugins": [
+    {
+      "name": "tool-advisor",
+      "source": "./",
+      "description": "Recommends Claude Code plugins, connectors and skills before each prompt, and reports which ones were actually used after."
+    }
+  ]
+}

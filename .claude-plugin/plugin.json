@@ -1,0 +1,17 @@
+{
+  "name": "tool-advisor",
+  "version": "0.1.0",
+  "description": "Recommends Claude Code plugins, connectors and skills before each prompt, and reports which ones were actually used after.",
+  "author": {
+    "name": "YOUR NAME"
+  },
+  "license": "MIT",
+  "keywords": [
+    "plugins",
+    "skills",
+    "mcp",
+    "connectors",
+    "recommendations"
+  ],
+  "repository": "https://github.com/YOUR-GITHUB-USERNAME/claude-tool-advisor"
+}

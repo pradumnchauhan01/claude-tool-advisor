@@ -1,0 +1,27 @@
+{
+  "description": "Tool Advisor: recommend tools before each prompt, report tool use after.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/bin/tool-advisor\" hook pre",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/bin/tool-advisor\" hook post",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}
