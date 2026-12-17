@@ -1,0 +1,17 @@
+[project]
+name = "claude-tool-advisor"
+version = "0.1.0"
+description = "Recommends and reports the Claude Code plugins, connectors and skills a prompt uses."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+advisor = "advisor.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

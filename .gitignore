@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.advisor/
+.claude/settings.local.json
+
+# Secrets: never commit real keys (this project needs none, but stay safe)
+.env
+.env.*
+!.env.example
