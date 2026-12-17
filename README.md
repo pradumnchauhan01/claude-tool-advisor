@@ -69,20 +69,20 @@ claude-tool-advisor/
 **Try it locally**, for one session, without installing:
 
 ```bash
-git clone https://github.com/YOUR-GITHUB-USERNAME/claude-tool-advisor.git
+git clone https://github.com/pradumnchauhan01/claude-tool-advisor.git
 claude --plugin-dir ./claude-tool-advisor
 ```
 
 **Install it from GitHub** inside Claude Code:
 
 ```
-/plugin install tool-advisor --marketplace YOUR-GITHUB-USERNAME/claude-tool-advisor
+/plugin install tool-advisor --marketplace pradumnchauhan01/claude-tool-advisor
 ```
 
 Or in two steps:
 
 ```
-/plugin marketplace add YOUR-GITHUB-USERNAME/claude-tool-advisor
+/plugin marketplace add pradumnchauhan01/claude-tool-advisor
 /plugin install tool-advisor@tool-advisor-marketplace
 ```
 
